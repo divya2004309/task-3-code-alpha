@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Divya Harshitha — Portfolio</title>
+<style>
+  :root{
+    --bg:#0b0f1a;
+    --card:#151c2c;
+    --accent:#7b5cff;   /* violet */
+    --accent2:#2dd4bf;  /* teal */
+    --text:#f0f4ff;
+    --mut:#9fb1ff;
+    --glass:rgba(255,255,255,.04);
+    --maxw:1100px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto;background:
+    radial-gradient(900px 400px at 10% -10%, #2dd4bf22, transparent),
+    linear-gradient(180deg,#020317,var(--bg));color:var(--text)}
+  header.site{position:sticky;top:0;background:rgba(2,6,20,.6);backdrop-filter:blur(10px);z-index:50}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:20px}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center}
+  .brand{font-weight:800;letter-spacing:.6px}
+  nav a{margin-left:18px;color:var(--mut);text-decoration:none;font-weight:600;font-size:14px}
+  section{padding:60px 0}
+  h1,h2,h3{margin:0}
+  h1{font-size:clamp(28px,5vw,44px)}
+  h2{font-size:28px;margin-bottom:16px;color:var(--accent2)}
+  .lead{color:rgba(233,241,255,.85);margin-top:12px}
+  .card{background:linear-gradient(180deg,var(--glass),transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,.05);box-shadow:0 10px 30px rgba(0,0,0,.6)}
+  .cta{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{padding:12px 16px;border-radius:12px;border:none;cursor:pointer;font-weight:700}
+  .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#021018}
+  .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--text)}
+  .btn.secondary span{color:var(--accent2)}
+  .projects{display:grid;gap:18px}
+  @media(min-width:800px){.projects{grid-template-columns:repeat(2,1fr)}}
+  .project-meta{color:var(--mut);font-size:13px;margin-top:10px}
+  .tag{display:inline-block;margin-top:8px;background:rgba(45,212,191,.08);color:var(--accent2);padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700}
+  /* typing effect */
+  .typing{font-weight:800;color:var(--accent2)}
+  /* Contact */
+  form{display:grid;gap:12px;margin-top:12px}
+  input,textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,.08);background:transparent;color:var(--text)}
+  button[type=submit]{padding:12px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#021018;font-weight:800;cursor:pointer}
+  footer{padding:20px 0;color:var(--mut);text-align:center;font-size:13px}
+</style>
+</head>
+<body>
+  <!-- NAV -->
+  <header class="site">
+    <div class="wrap nav-inner">
+      <div class="brand">DIVYA <span style="color:var(--accent)">HARSHITHA</span></div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home">
+      <div class="wrap" style="display:grid;gap:20px;grid-template-columns:1fr;align-items:center">
+        <div>
+          <h1>Hi, I'm <span style="color:var(--accent)">Divya</span> — <span class="typing" id="typed"></span></h1>
+          <p class="lead">Final-year B.Tech (AI, 2026). Skilled in Python, SQL, JavaScript, and Power BI. I build dashboards and clean UI that merge analytics with product design.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="DIVYA HARSHITHA RESUME 2.pdf" target="_blank"><span>Download CV</span></a>
+          </div>
+        </div>
+        <div class="card">
+          <strong>Quick Info</strong>
+          <p style="margin-top:8px;font-size:14px;line-height:1.5">
+            📍 Korukonda, Andhra Pradesh, India<br>
+            ✉️ <a href="mailto:divyatiruveedhi2026ists@gmail.com" style="color:var(--accent2)">divyatiruveedhi2026ists@gmail.com</a>
+            🔗 <a href="https://linkedin.com/in/divya-harshitha-tiruveedhi-ba1352289" target="_blank" style="color:var(--accent2)">LinkedIn</a> · 
+            <a href="https://github.com/divyaharshitha2004" target="_blank" style="color:var(--accent2)">GitHub</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article class="card">
+            <h3>Power BI Sales Dashboard</h3>
+            <p>Interactive sales dashboard with region/product KPIs, filters, and drilldowns. Built using DAX measures for revenue, growth %, and top-product analysis.</p>
+            <div class="project-meta">Tools: Power BI · DAX · Excel</div>
+            <div class="tag">Data Visualization</div>
+          </article>
+
+          <article class="card">
+            <h3>California Wildfires Dashboard</h3>
+            <p>Analyzed wildfire data to visualize patterns and impacts over time using maps and time-series visuals.</p>
+            <div class="project-meta">Tools: Power BI · Geospatial Visuals</div>
+            <div class="tag">Analytics</div>
+          </article>
+
+          <article class="card">
+            <h3>Temperature Converter (Web App)</h3>
+            <p>Responsive tool for converting Celsius, Fahrenheit, and Kelvin. Focused on mobile-first accessibility and clean UI.</p>
+            <div class="project-meta">Tools: HTML · CSS · JavaScript</div>
+            <div class="tag">Frontend</div>
+          </article>
+
+          <article class="card">
+            <h3>Password Generator (Web Tool)</h3>
+            <p>Secure password generator with configurable length, symbols, and entropy indicator.</p>
+            <div class="project-meta">Tools: HTML · JS</div>
+            <div class="tag">Utility</div>
+          </article>
+
+          <article class="card">
+            <h3>Internship Project — Amravathi Software Innovations</h3>
+            <p>Automated data workflows with Python, reducing manual effort by ~40% and improving accuracy. Contributed to client-facing modules.</p>
+            <div class="project-meta">Python · Automation · Collaboration</div>
+            <div class="tag">Internship</div>
+          </article>
+
+          <article class="card">
+            <h3>Full Stack Trainee — Data Valley.AI</h3>
+            <p>Developed responsive web apps (Temp Converter, Password Generator). Improved load speed by 20% through optimization.</p>
+            <div class="project-meta">HTML · CSS · JS</div>
+            <div class="tag">Training</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume">
+      <div class="wrap">
+        <h2>Resume</h2>
+        <p>You can <a href="DIVYA HARSHITHA RESUME 2.pdf" target="_blank" style="color:var(--accent2);font-weight:700">download my CV here</a>.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <div style="display:grid;gap:20px;grid-template-columns:1fr 1fr">
+          <div class="card">
+            <strong>Connect with me</strong>
+            <p style="margin-top:8px;font-size:14px">
+              ✉️ <a href="mailto:divyatiruveedhi2026ists@gmail.com" style="color:var(--accent2)">divyatiruveedhi2026ists@gmail.com</a>
+              🔗 <a href="https://linkedin.com/in/divya-harshitha-tiruveedhi-ba1352289" target="_blank" style="color:var(--accent2)">LinkedIn</a><br>
+              💻 <a href="https://github.com/divyaharshitha2004" target="_blank" style="color:var(--accent2)">GitHub</a>
+            </p>
+          </div>
+
+          <div class="card">
+            <strong>Send me a message</strong>
+            <form onsubmit="event.preventDefault(); alert('Message not sent — connect via email/LinkedIn instead.');">
+              <input placeholder="Your name" required />
+              <input placeholder="Your email" required />
+              <textarea rows="4" placeholder="Message" required></textarea>
+              <button type="submit">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Divya Harshitha • Built with HTML, CSS, and JS</footer>
+
+<script>
+const roles = ["Frontend Developer","Data Analyst","Creative UI Builder"];
+let i=0,j=0,deleting=false;
+const speed = 70; // typing speed
+const el = document.getElementById("typed");
+
+function typeLoop(){
+  const word = roles[i];
+  if(!deleting){
+    el.textContent = word.slice(0,++j);
+    if(j === word.length){deleting=true;setTimeout(typeLoop,800);return;}
+  } else {
+    el.textContent = word.slice(0,--j);
+    if(j === 0){deleting=false;i=(i+1)%roles.length;}
+  }
+  setTimeout(typeLoop,deleting?40:speed);
+}
+typeLoop();
+</script>
+</body>
+</html>
